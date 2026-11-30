@@ -204,10 +204,62 @@ footer .soc{margin:12px 0 0}footer .soc a{width:36px;height:36px;border-radius:1
 .studio{background:#172028;color:white;border-radius:var(--r);padding:clamp(20px,4vw,50px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px}.studio p{color:#d6dce1;margin:16px 0 24px;max-width:46ch}.studio figure{margin:0;text-align:center;min-width:0}.studio canvas{display:block;width:100%;height:auto}.studio input{display:block;width:min(100%,280px);margin:10px auto;accent-color:#f2701c}
 .hero{min-height:clamp(480px,72svh,600px);display:grid}.hcopy{position:relative;inset:auto;padding:30px 34px 58px}.prog{z-index:4}
 @media(max-width:650px){.studio{grid-template-columns:1fr}.hcopy{padding:24px 18px 48px}}
+
+/* Promotion and alternatives to the rotating tent */
+#variants, #promotions, #promo { scroll-margin-top: 100px; }
+.floor-offer, .variant-panel { overflow: hidden; border-radius: var(--r); }
+.floor-offer { display:grid; grid-template-columns: 1.3fr 1fr; background:#fff; border:1px solid var(--line); }
+.floor-copy, .interior-copy, .compare, .custom-plan { padding:clamp(22px,4vw,58px); }
+.offer-label { display:inline-block; padding:4px 12px; border-radius:20px; background:#ffead9; color:#893700; font-weight:800; margin-bottom:14px; }
+.floor-copy h2, .variant-panel h2 { font-size:clamp(27px,3.3vw,50px); line-height:1.08; letter-spacing:-.045em; margin:0 0 12px; }
+.floor-price { display:flex; flex-wrap:wrap; align-items:baseline; gap:14px; margin:14px 0 20px; }
+.floor-price strong { font-size:clamp(28px,3vw,44px); letter-spacing:-.04em; }
+.floor-price s { color:var(--mut); }
+.floor-actions, .photo-buttons, .variant-picker, .variant-buttons, .size-inputs { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.floor-actions { gap:18px; }
+.guide-link, .compare thead a { text-decoration:underline; text-underline-offset:4px; }
+.floor-image { display:grid; place-items:center; background:radial-gradient(ellipse at center,#e6eff2,#cad8dd); padding:22px; }
+.floor-image img { height:clamp(120px,17vw,220px); width:auto; max-width:95%; object-fit:contain; transform:rotate(-8deg); filter:drop-shadow(6px 12px 10px rgba(24,48,65,.22)); }
+.variant-picker { justify-content:space-between; margin-bottom:14px; gap:8px 18px; }
+.variant-picker>span { font-weight:750; }
+.variant-buttons { padding:4px; background:#e2e5e7; border-radius:14px; gap:2px; }
+.variant-buttons button,.photo-buttons button { border:0; border-radius:10px; background:transparent; color:var(--ink); cursor:pointer; padding:10px 15px; font:700 14px/1.25 Manrope,sans-serif; }
+.variant-buttons button[aria-pressed="true"] { background:var(--ink); color:#fff; }
+.variant-panel[hidden] { display:none; }
+.interior { display:grid; grid-template-columns:1.25fr 1fr; background:#17272a; color:#fff; }
+.interior-photo { min-height:300px; position:relative; background:#2b302b; }
+.interior-photo img { position:absolute; width:100%; height:100%; object-fit:cover; }
+.interior-copy { align-self:center; }
+.interior-copy p,.custom-plan p,.compare p { margin:0 0 22px; max-width:53ch; }
+.interior-copy p { color:#dae5e2; }
+.photo-buttons button { color:#fff; border:1px solid #718380; }
+.photo-buttons button[aria-pressed="true"] { background:#f9f4e7; color:#182624; border-color:#f9f4e7; }
+.compare { background:white; border:1px solid var(--line); }
+.compare table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+.compare :is(th,td) { padding:12px; text-align:left; border-bottom:1px solid var(--line); }
+.compare thead { background:#eff2ec; color:#283d33; }
+.compare tbody th { font-weight:600; color:var(--mut); }
+.custom-plan { display:grid; grid-template-columns:1.1fr 1fr; gap:clamp(20px,4vw,58px); align-items:center; background:#eee9de; }
+.size-inputs { margin:20px 0; }
+.size-inputs label { display:grid; gap:5px; font-weight:650; font-size:14px; }
+.size-inputs input { width:110px; border-radius:8px; border:1px solid #9b978e; padding:8px 10px; font:inherit; background:#fff; color:var(--ink); }
+.plan-grid { margin:0; display:flex; min-height:250px; flex-direction:column; align-items:center; justify-content:center; gap:10px; border-radius:14px; background-color:#233d37; background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px); background-size:18px 18px; color:#edf5e7; }
+.footprint { display:grid; place-items:center; width:175px; height:140px; background:#d2ecd129; border:2px solid #c1dcb9; }
+#plan-area { color:white; background:#233d37; padding:3px 8px; font-size:20px; font-weight:800; white-space:nowrap; }
+.plan-grid figcaption { font-size:13px; }
+@media(max-width:680px){
+ .floor-offer,.interior,.custom-plan { grid-template-columns:1fr; }
+ .floor-image { grid-row:1; }
+ .interior-photo { min-height:220px; }
+ .variant-buttons { flex-wrap:nowrap; max-width:100%; }
+ .variant-buttons button { padding:11px 8px; font-size:13px; }
+ .compare :is(th,td) { font-size:13px; padding:9px 4px; }
+ .plan-grid { min-height:220px; }
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="w"><div class="tl"><span class="soc"><a href="https://vk.com/exproequipment" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M3 7h3.2c.2 4 2 5.7 3.3 6V7h3v3.4c1.3-.1 2.6-1.7 3.1-3.4h3c-.5 2.4-2.1 4.1-3.3 4.8 1.2.6 3 2 3.7 4.6h-3.3c-.6-1.7-2-3-3.2-3.1V17h-.4C6.8 17 3.3 14 3 7Z"/></svg></a><a href="https://rutube.ru/channel/43542476/videos/" aria-label="Rutube"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 5h11.5c2.6 0 4.5 1.8 4.5 4.3 0 2-1.3 3.6-3.2 4.1L20 19h-3.7l-2.9-5.4H7.5V19H4Zm3.5 3v2.8h7.3c.9 0 1.6-.6 1.6-1.4S15.7 8 14.8 8Z"/></svg></a><a href="http://t.me/+79059835976" aria-label="Telegram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.6 4.2 3.4 10.8c-1.2.5-1.1 1.2-.2 1.5l4.4 1.4 1.7 5.2c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-13.6c.3-1.2-.4-1.8-1.6-1.8Zm-3.4 4-7.5 6.8-.3 3.1-1.4-4.6 8.8-5.5c.4-.2.7.1.4.2Z"/></svg></a><a href="http://wa.me/+79059835976" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Zm5.2 12.7c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a><a href="https://max.ru/u/f9LHodD0cOIaZmX5PJWblovr63jVH_NXpuZb1nKjP1pdw1wi9KetFnnHGJE" aria-label="MAX"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.7 1.6 5.1L4 21l3.9-.6A9 9 0 1 0 12 3Zm4 12.5h-1.8v-4.3l-2.2 3h-.1l-2.2-3v4.3H8v-7h1.8l2.3 3.3 2.2-3.3H16Z"/></svg></a></span></div><div class="offers" id="offers" aria-live="polite"><a class="of on" href="#promo"><i>%</i><b>Скидка 40% на толстый пол</b><span>при покупке любой палатки</span><em>Забрать →</em></a><a class="of" href="#order"><i>×4</i><b>Рассрочка Сбера на 4 месяца</b><span>без переплат и комиссий</span><em>Оформить →</em></a><a class="of" href="#dlv"><i>24ч</i><b>Отгрузка за 1 день</b><span>товары в наличии, доставка по России и СНГ</span><em>Рассчитать →</em></a><a class="of" href="#order"><i>NEW</i><b>Новинка: скрадок охотничий</b><span>принимаем предзаказы</span><em>Хочу →</em></a><a class="of" href="#order"><i>10%</i><b>Кешбэк 10% за отзыв</b><span>вернём деньги на карту</span><em>Подробнее →</em></a></div><div class="tr"><span class="live" id="live"><i></i><span>На связи до 21:00</span></span><a href="tel:78006005229" class="tph"><b>8 800 600-52-29</b><small>звонок бесплатный</small></a></div></div></div>
+<div class="top"><div class="w"><div class="tl"><span class="soc"><a href="https://vk.com/exproequipment" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M3 7h3.2c.2 4 2 5.7 3.3 6V7h3v3.4c1.3-.1 2.6-1.7 3.1-3.4h3c-.5 2.4-2.1 4.1-3.3 4.8 1.2.6 3 2 3.7 4.6h-3.3c-.6-1.7-2-3-3.2-3.1V17h-.4C6.8 17 3.3 14 3 7Z"/></svg></a><a href="https://rutube.ru/channel/43542476/videos/" aria-label="Rutube"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 5h11.5c2.6 0 4.5 1.8 4.5 4.3 0 2-1.3 3.6-3.2 4.1L20 19h-3.7l-2.9-5.4H7.5V19H4Zm3.5 3v2.8h7.3c.9 0 1.6-.6 1.6-1.4S15.7 8 14.8 8Z"/></svg></a><a href="http://t.me/+79059835976" aria-label="Telegram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.6 4.2 3.4 10.8c-1.2.5-1.1 1.2-.2 1.5l4.4 1.4 1.7 5.2c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-13.6c.3-1.2-.4-1.8-1.6-1.8Zm-3.4 4-7.5 6.8-.3 3.1-1.4-4.6 8.8-5.5c.4-.2.7.1.4.2Z"/></svg></a><a href="http://wa.me/+79059835976" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Zm5.2 12.7c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a><a href="https://max.ru/u/f9LHodD0cOIaZmX5PJWblovr63jVH_NXpuZb1nKjP1pdw1wi9KetFnnHGJE" aria-label="MAX"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.7 1.6 5.1L4 21l3.9-.6A9 9 0 1 0 12 3Zm4 12.5h-1.8v-4.3l-2.2 3h-.1l-2.2-3v4.3H8v-7h1.8l2.3 3.3 2.2-3.3H16Z"/></svg></a></span></div><div class="offers" id="offers" aria-live="polite"><a class="of on" href="#order"><i>×4</i><b>Рассрочка Сбера на 4 месяца</b><span>без переплат и комиссий</span><em>Оформить →</em></a><a class="of" href="#dlv"><i>24ч</i><b>Отгрузка за 1 день</b><span>товары в наличии, доставка по России и СНГ</span><em>Рассчитать →</em></a><a class="of" href="#order"><i>NEW</i><b>Новинка: скрадок охотничий</b><span>принимаем предзаказы</span><em>Хочу →</em></a></div><div class="tr"><span class="live" id="live"><i></i><span>На связи до 21:00</span></span><a href="tel:78006005229" class="tph"><b>8 800 600-52-29</b><small>звонок бесплатный</small></a></div></div></div>
 <header class="hdr"><div class="w">
  <a class="logo" href="#"><i>EX</i>PRO</a>
  <a class="btn bd" href="#cat" style="padding:11px 16px">Каталог</a>
@@ -268,34 +320,21 @@ footer .soc{margin:12px 0 0}footer .soc a{width:36px;height:36px;border-radius:1
    <div><b>12 мес</b><strong>Гарантия</strong><span>Шьём сами - отвечаем за каждый шов</span></div>
    <div><b>1 день</b><strong>Отгрузка</strong><span>Товары в наличии - доставка по России и СНГ</span></div>
    <div><b>×4</b><strong>Рассрочка Сбера</strong><span>Без комиссий и переплат</span></div>
-   <div><b>10%</b><strong>Кешбэк за отзыв</strong><span>Возвращаем деньги за честный отзыв</span></div>
-   <div><b>40%</b><strong>Скидка на пол</strong><span>При покупке любой палатки</span></div>
+   <div><b>Самовывоз</b><strong>В Барнауле</strong><span>Заберите заказ у производителя</span></div>
+   <div><b>На выбор</b><strong>Комплектация</strong><span>Обсудите оснащение палатки перед пошивом</span></div>
    <div class="dk"><b>свой</b><strong>Размер под вас</strong><span>Палатка на заказ по вашему чертежу</span></div>
   </div>
  </section>
 
- <!-- 8 акции -->
- <section class="rv" id="promotions" aria-labelledby="promo-title">
-  <h2 id="promo-title">Акции</h2>
-  <div class="cards">
-   <article class="pc"><div class="im"><img src="img/floor.webp" alt="Секции тёплого пола EX-PRO"><span class="cut">−40%</span></div>
-    <h3>Тёплый пол в комплекте с палаткой</h3><p>При покупке палатки пол «Зима 2» толщиной 5 см стоит 6 900 ₽ вместо 11 500 ₽.</p><a class="btn bo" href="#order" data-topic="Палатка с тёплым полом со скидкой 40%">Подобрать комплект</a></article>
-   <article class="pc"><div class="im"><img src="img/yurta.webp" alt="Зимняя палатка EX-PRO"></div>
-    <h3>Бесплатная доставка зимней палатки</h3><p>Оформите покупку в день обращения — доставку оплатим мы. Акция действует за исключением отдалённых регионов.</p><a class="btn bo" href="#order" data-topic="Бесплатная доставка зимней палатки в день обращения">Уточнить по своему городу</a></article>
-   <article class="pc"><div class="im"><img src="img/summer.webp" alt="Летняя палатка EX-PRO"></div>
-    <h3>Летняя палатка зимой дешевле</h3><p>Купите летнюю палатку зимой по сезонной цене и получите доставку в подарок.</p><a class="btn bo" href="#order" data-topic="Летняя палатка зимой с доставкой в подарок">Узнать зимнюю цену</a></article>
+ <section class="floor-offer" id="promotions" aria-labelledby="promo-title">
+  <div id="promo" class="floor-copy">
+   <span class="offer-label">Акция</span>
+   <h2 id="promo-title">Толстый пол со скидкой 40%</h2>
+   <p>При покупке любой палатки EX-PRO.</p>
+   <div class="floor-price"><strong>6 900 ₽</strong> <s>11 500 ₽</s></div>
+   <div class="floor-actions"><a class="btn bo" href="https://ex-equip.ru/catalog/winter-tents">Выбрать палатку</a><a class="guide-link" href="https://ex-equip.ru/special-offer">Все акции EX-PRO ↗</a></div>
   </div>
- </section>
-
- <!-- 9 акция пол -->
- <section class="rv">
-  <div class="b9" id="promo">
-   <div class="l"><span class="badge">Акция</span><h3>Купите палатку - толстый пол со скидкой 40%</h3>
-    <div class="pr">6 900 ₽<s>11 500 ₽</s></div>
-    <div class="adv"><div><b>Тёплый пол</b>5 см между вами и льдом</div><div><b>Не промерзает</b>даже при -45 °C</div><div><b>Плотные пазлы</b>без щелей и сквозняков</div></div>
-    <a class="btn bo" href="#cat">Выбрать палатку</a></div>
-   <div class="r"><div class="puz"><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Пазлы собираются за минуту</span></div>
-  </div>
+  <div class="floor-image"><img src="img/floor.webp" loading="lazy" alt="Секция толстого пола EX-PRO с пазами по краям"></div>
  </section>
 
  <!-- 10 цель + производство -->
@@ -309,7 +348,41 @@ footer .soc{margin:12px 0 0}footer .soc a{width:36px;height:36px;border-radius:1
   </div>
  </section>
 
- <section class="studio rv" aria-labelledby="studio-title"><div><h2 id="studio-title">Палатка-куб в объёме</h2><p>Поверните схему, чтобы рассмотреть вход, боковые стенки и форму крыши. Для пошива под заказ размер и расположение окон уточняются отдельно.</p><a class="btn bo" href="#order" data-topic="Палатка-куб под заказ">Обсудить размер</a></div><figure><canvas id="tent-model" width="640" height="360" aria-label="Объёмная схема палатки-куба с входом и боковым окном"></canvas><label for="angle">Поворот модели</label><input type="range" id="angle" min="-180" max="180" value="32" aria-label="Поворот модели в градусах"></figure></section>
+ <section id="variants" aria-label="Три варианта блока о палатках">
+  <nav class="variant-picker" aria-label="Варианты блока">
+   <span>Вариант блока</span>
+   <div class="variant-buttons">
+    <button type="button" aria-controls="tent-inside" aria-pressed="true">Изнутри</button>
+    <button type="button" aria-controls="tent-compare" aria-pressed="false">Сравнение</button>
+    <button type="button" aria-controls="tent-custom" aria-pressed="false">Свой размер</button>
+   </div>
+  </nav>
+  <article class="variant-panel interior" id="tent-inside" aria-labelledby="inside-title">
+   <div class="interior-photo"><img src="img/inside.webp" loading="lazy" alt="Внутри палатки EX-PRO стоят складные столы и стулья"></div>
+   <div class="interior-copy"><h2 id="inside-title">Загляните внутрь</h2>
+    <p>Посмотрите, как в палатке разместили походную мебель и сколько места осталось для прохода.</p>
+    <div class="photo-buttons" role="group" aria-label="Ракурс фотографии"><button type="button" aria-pressed="true">Общий вид</button><button type="button" aria-pressed="false">Каркас</button></div>
+   </div>
+  </article>
+  <article class="variant-panel compare" id="tent-compare" aria-labelledby="compare-title" hidden>
+   <h2 id="compare-title">Куб или Юрта?</h2>
+   <p>Сравните две зимние модели по месту внутри и количеству входов.</p>
+   <table><thead><tr><td></td><th scope="col"><a href="https://ex-equip.ru/catalog/winter-tents/palatka-kub-ex-pro-winter-2">Куб Зима 2 ↗</a></th><th scope="col"><a href="https://ex-equip.ru/catalog/winter-tents/palatka-ex-pro-winter-iurta">Зима Юрта ↗</a></th></tr></thead>
+   <tbody><tr><th scope="row">Вместимость</th><td>до 4 человек</td><td>до 5 человек</td></tr>
+   <tr><th scope="row">Площадь пола</th><td>6,48 м²</td><td>8,4 м²</td></tr>
+   <tr><th scope="row">Высота</th><td>2 м</td><td>2,2 м</td></tr>
+   <tr><th scope="row">Входы</th><td>2</td><td>3</td></tr></tbody></table>
+  </article>
+  <article class="variant-panel custom-plan" id="tent-custom" aria-labelledby="custom-title" hidden>
+   <div><h2 id="custom-title">Палатка по вашим размерам</h2>
+    <p>Введите желаемую длину и ширину пола. Размеры перейдут в демо-заявку на индивидуальный пошив.</p>
+    <form id="size-plan"><div class="size-inputs"><label>Длина, см<input name="lengthCm" type="number" min="1" step="1" value="300" required></label>
+    <label>Ширина, см<input name="widthCm" type="number" min="1" step="1" value="240" required></label></div>
+    <button type="submit" class="btn bd">Обсудить такой размер</button></form>
+   </div>
+   <figure class="plan-grid"><div class="footprint"><output id="plan-area" aria-live="polite">7,2 м²</output></div><figcaption>Эскиз площади пола</figcaption></figure>
+  </article>
+ </section>
  <!-- форма + 11-13 -->
  <section class="rv" id="order">
   <div class="order">
@@ -429,6 +502,51 @@ const msg=document.getElementById("msg"),fab=document.getElementById("fab");fab.
 
 (()=>{const r=document.getElementById("srng"),f=n=>n.toLocaleString("ru-RU").replace(/,/g," ")+" ₽",P=document.getElementById("spay"),M=["Сегодня","Через 1 мес.","Через 2 мес.","Через 3 мес."];function upd(){const v=+r.value,m=Math.ceil(v/4);ssum.textContent=f(v);smon.textContent=f(m);P.innerHTML=M.map(t=>"<div><i></i><b>"+f(m)+"</b>"+t+"</div>").join("")}document.querySelectorAll("#schips button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#schips button").forEach(x=>x.classList.toggle("on",x===b));if(+b.dataset.p)r.value=b.dataset.p;else r.focus();upd()});r.oninput=()=>{document.querySelectorAll("#schips button").forEach(x=>x.classList.toggle("on",x.dataset.p==="0"));upd()};upd()})();
 </script>
-<script src="model.js"></script>
+<script>
+const variantButtons = [...document.querySelectorAll('.variant-buttons button')];
+for (const button of variantButtons) {
+  button.addEventListener('click', () => {
+    for (const option of variantButtons) {
+      const selected = option === button;
+      option.setAttribute('aria-pressed', String(selected));
+      document.getElementById(option.getAttribute('aria-controls')).hidden = !selected;
+    }
+  });
+}
+const photos = [
+  {src:'img/inside.webp', alt:'Внутри палатки EX-PRO стоят складные столы и стулья', text:'Посмотрите, как в палатке разместили походную мебель и сколько места осталось для прохода.'},
+  {src:'img/grand-in.webp', alt:'Спицы каркаса сходятся под потолком палатки', text:'Посмотрите вверх. На фотографии видны спицы каркаса и центральный узел, который соединяет их под крышей.'}
+];
+const photoButtons = [...document.querySelectorAll('.photo-buttons button')];
+photoButtons.forEach((button,index) => button.addEventListener('click', () => {
+  const photo = photos[index];
+  const img = document.querySelector('.interior-photo img');
+  img.alt = photo.alt;
+  img.src = photo.src;
+  document.querySelector('.interior-copy p').textContent = photo.text;
+  photoButtons.forEach(option => option.setAttribute('aria-pressed',String(option === button)));
+}));
+const plan = document.getElementById('size-plan');
+const area = document.getElementById('plan-area');
+const footprint = document.querySelector('.footprint');
+plan.addEventListener('input', () => {
+  if (!plan.checkValidity()) {
+    area.textContent = '—';
+    return;
+  }
+  const length = plan.elements.lengthCm.valueAsNumber;
+  const width = plan.elements.widthCm.valueAsNumber;
+  const scale = 175 / Math.max(length,width);
+  footprint.style.width = (length*scale) + 'px';
+  footprint.style.height = (width*scale) + 'px';
+  area.textContent = (length*width/10000).toLocaleString('ru-RU',{maximumFractionDigits:4}) + ' м²';
+});
+plan.addEventListener('submit', event => {
+  event.preventDefault();
+  document.getElementById('order-topic').textContent = 'Индивидуальный пошив · пол ' + plan.elements.lengthCm.value + ' × ' + plan.elements.widthCm.value + ' см';
+  location.hash = 'order';
+  document.querySelector('#order input').focus({preventScroll:true});
+});
+</script>
 </body>
 </html>
