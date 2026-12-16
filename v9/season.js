@@ -38,7 +38,7 @@ const slides=[
     "advice": "Обсудить проект"
   },
   {
-    "image": "../v5/assets/source-23.webp",
+    "image": "assets/alpine.webp",
     "alt": "Синяя палатка EX-PRO у горного озера",
     "kicker": "Производство в Барнауле",
     "title": "От выкройки до стоянки",
