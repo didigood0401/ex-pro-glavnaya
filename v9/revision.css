@@ -1,0 +1,166 @@
+@font-face{font-family:Manrope;src:url(assets/Manrope.ttf) format('truetype');font-weight:300 800;font-display:swap}
+:root{--accent:#bb4508;--accent-hover:#a83c05;--radius:16px;--night:#132b3b}
+body{font-family:Manrope,Arial,sans-serif}
+.informer{background:linear-gradient(90deg,#f0f7fa 0%,#f0f7fafa 32%,#eff6fbc9 68%,#afccde40),url('../v5/assets/source-31.webp') center 43%/cover;color:#19354b;border-radius:12px;min-height:79px;height:auto;display:flex;justify-content:flex-start;gap:17px;padding:12px 26px;margin:17px auto;line-height:1.35}
+.informer p{font-size:clamp(16px,1.53vw,22px);font-weight:800;letter-spacing:-.027em;text-wrap:pretty}
+.informer button{border:1px solid #fff9;background:#fff;color:#183748;display:flex;align-items:center;font-size:14px;font-weight:800;gap:12px;min-height:44px;padding:0 18px;border-radius:8px;margin-left:auto;white-space:nowrap;transition:background .22s}
+.informer button:hover{background:#edf5fa}
+.snowmark{width:37px;height:37px;color:#376482;flex:none}
+.informer button svg,.go svg,#season-link svg,.tent-categories a>svg:last-child{width:19px;height:19px;flex:none;transition:transform .23s}
+.go svg{width:16px}
+.catalog-grid{gap:18px;grid-template-rows:repeat(2,clamp(266px,20.2vw,292px)) 222px}
+.seasonal{background:var(--night);display:grid;grid-template-rows:42px minmax(0,1fr) auto}
+.seasonal:after{display:none}
+.production-label{background:#102837;height:42px;padding:0 29px;font-size:14px;letter-spacing:.01em}
+.production-label span{color:#d7e2e8}
+.season-stage{display:flex;flex-direction:column;justify-content:space-between;isolation:isolate;position:relative;overflow:hidden;padding:0 clamp(20px,2.2vw,36px);background:#19384c}
+.seasonal .hero-photo{inset:0 0 0 auto;max-width:none;width:100%;height:100%;object-position:center 50%}
+.seasonal[data-active-slide="0"] .hero-photo{width:83%;right:-10%;object-position:50% 49%}
+.season-stage:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#102939 0%,#102939f5 22%,#10293990 45%,transparent 73%),linear-gradient(0deg,#0b2232fa,#10293900 32%)}
+.hero-copy{position:static;inset:auto;margin:auto 0;max-width:51%;padding-top:12px}
+.hero-copy h1{font-size:clamp(39px,3.8vw,56px);font-weight:800;max-width:14ch;letter-spacing:-.048em;line-height:1.055;margin:13px 0 14px;text-wrap:balance}
+.hero-copy .eyebrow{font-size:clamp(10px,.87vw,13px);letter-spacing:.115em;color:#ffbe83}
+.hero-copy p{font-size:clamp(15px,1.17vw,17px);max-width:38ch;line-height:1.54;letter-spacing:-.012em;font-weight:560;text-wrap:pretty;color:#fff}
+#season-link{min-height:53px;gap:23px;margin-top:22px;border-radius:9px;font-weight:800;font-size:16px;background:#d04c07;padding-inline:21px}
+#season-link:hover{background:#b93f00}
+#season-link:hover svg,.side:hover svg,.tent-categories a:hover>svg:last-child,.informer button:hover svg{transform:translateX(4px)}
+.slide-nav,.slide-tabs,.slide-controls{display:flex;align-items:center;gap:17px}
+.slide-nav{padding:10px 0 15px;justify-content:space-between}
+.slide-tabs{gap:clamp(13px,1.6vw,24px)}
+.slide-tabs button{font-weight:680;min-height:44px;font-size:13px;padding:0 0 1px;color:#e3edf2;background:none;position:relative}
+.slide-tabs button:after{content:'';position:absolute;inset:auto 0 3px;height:2px;transform:scaleX(0);transition:transform .25s ease;transform-origin:left;background:#fa913d}
+.slide-tabs [aria-pressed=true]:after,.slide-tabs button:hover:after{transform:none}
+.slide-tabs [aria-pressed=true]{color:white}
+.slide-controls{gap:11px;font-size:12px;font-variant-numeric:tabular-nums;font-weight:750}
+.slide-controls button{display:grid;place-items:center;width:42px;height:42px;background:#0c243880;border:1px solid #fffc;border-radius:50%;color:#fff}
+.slide-controls button:hover{background:#224d65}
+.slide-controls button:first-child svg{transform:rotate(180deg)}
+.slide-controls svg{width:22px}
+.tent-categories{position:static;padding:13px;gap:10px;background:#112838}
+.tent-categories a{display:flex;gap:12px;justify-content:flex-start;font-size:clamp(14px,1.13vw,16px);min-height:75px;line-height:1.27;padding:10px 17px;border-radius:9px;font-weight:770}
+.tent-categories a>svg:last-child{margin-left:auto;color:#475965}
+.tent-mark{width:47px;flex:none}
+.side{background:#1b3341;padding:0;align-items:stretch}
+.side>img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.side.hide>img{object-position:center 55%}
+.side:after{background:linear-gradient(0deg,#081b28fa,#112536ce 27%,#14324a33 59%,#0f243400 76%)}
+.side>div{width:100%;display:flex;justify-content:flex-end;flex-direction:column;padding:17px 21px}
+.side h2{color:#fff;font-size:clamp(23px,2.08vw,31px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.go{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#fff;margin-top:9px;min-height:24px}
+.go svg{color:#ffb773}
+.travel.heater{background:#e8eff1}
+.accessories h2,.heater h2{font-size:clamp(24px,2.1vw,31px);max-width:57%;margin-bottom:20px;line-height:1.15}
+.heater>img{width:45%;height:89%;bottom:4%;right:-1%;mix-blend-mode:multiply}
+.category-tags{gap:6px;max-width:61%}
+.category-tags span{font-size:12px;font-weight:760;padding:7px 10px}
+.advantages h3{text-wrap:pretty}
+.advantages>div{min-width:0}
+.season-offers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:26px}
+.season-offers article{background:#f6eee7;border-top:3px solid #d9530b;padding:25px 28px}
+.season-offers article:last-child{background:#eef1f0;border-top-color:#334c45}
+.season-offers article>span{font-size:10px;letter-spacing:.12em;font-weight:800;color:#746251}
+.season-offers h3{font-size:27px;margin:12px 0}
+.season-offers p{font-size:14px;max-width:430px;color:#5e6666}
+.season-offers button{background:transparent;padding:0;min-height:44px;margin-top:10px;white-space:normal;text-align:left}
+.floor-right>img{border-radius:8px;max-width:210px;height:145px;margin:0 0 8px;object-fit:cover}
+.gallery-item:first-child img{object-position:50% 50%}
+@media(min-width:901px) and (max-width:1150px){
+ .catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(220px,1.1fr);gap:14px;grid-template-rows:repeat(2,262px) 202px}
+ .hero-copy{max-width:54%}.hero-copy h1{font-size:37px}.hero-copy p{font-size:14px}.hero-copy .eyebrow{font-size:10px}
+ .season-stage{padding-inline:22px}.production-label{padding:0 22px}
+ .tent-categories a{padding:8px 11px;gap:7px;font-size:13px;min-height:69px}.tent-mark{width:38px}
+ .side>div{padding:16px}.side h2{font-size:24px}
+ .category-tags span{padding:6px 8px;font-size:11px}
+ .accessories>img,.heater>img{width:44%}.accessories h2,.heater h2{font-size:25px}
+}
+@media(max-width:900px){
+ .informer{padding:12px 16px;gap:13px}.informer p{font-size:17px}.informer button{padding:0 13px;font-size:13px;gap:6px}
+ .catalog-grid{grid-template-rows:539px 262px 197px;gap:15px}
+ .hero-copy h1{font-size:clamp(32px,5vw,41px)}.hero-copy{max-width:56%}.hero-copy p{font-size:15px}
+ .tent-categories a{padding:8px 12px;gap:9px;min-height:66px;font-size:13px}.tent-mark{width:37px}
+ .side h2{font-size:26px}.side>img{object-position:center 58%}.side.hide>img{object-position:center 60%}
+ .accessories,.heater{padding:18px 15px;align-items:flex-start}
+ .accessories h2,.heater h2{max-width:74%;font-size:22px}
+ .category-tags{position:absolute;left:15px;bottom:15px;max-width:70%;gap:5px}
+ .category-tags span{font-size:11px;padding:5px 7px}.heater>img,.accessories>img{height:61%;width:52%;right:-13px;bottom:20px;opacity:1}
+}
+@media(min-width:601px) and (max-width:720px){
+ .slide-tabs{gap:13px}.slide-tabs button{font-size:12px}.slide-controls span,.tent-categories a>svg:last-child{display:none}
+ .advantages h3{font-size:13px}.advantages>div{padding:16px}.advantages{gap:9px}
+ .category-tags{max-width:60%}.hero-copy .eyebrow{letter-spacing:.07em}
+}
+@media(max-width:600px){
+ .topbar .btn{min-height:34px}
+ .informer{display:grid;grid-template-columns:30px minmax(0,1fr);align-content:center;gap:0 12px;min-height:88px;margin:12px auto;padding:10px 13px 5px;text-align:left;background-position:65% 45%}
+ .informer p{font-size:clamp(14px,3.8vw,16px);line-height:1.28;max-width:29ch}
+ .informer button{grid-column:2;margin:0;padding:0;min-height:34px;justify-self:start;background:none;border:0;color:#163d55;font-size:12px}
+ .snowmark{width:30px;height:30px}.informer button svg{width:16px}
+ .catalog-grid{grid-template-rows:auto clamp(185px,54vw,250px) clamp(215px,57vw,270px);gap:12px}
+ .seasonal{grid-template-rows:35px auto auto;min-width:0}
+ .production-label{font-size:11px;font-weight:760;letter-spacing:0;padding-inline:14px;height:35px}.production-label span{font-size:10px;letter-spacing:.01em}
+ .season-stage{padding:0 16px;background:#10293b;overflow:visible}
+ .seasonal .hero-photo,.seasonal[data-active-slide="0"] .hero-photo{inset:0 auto auto 0;height:clamp(202px,59vw,300px);width:100%;object-position:center 48%}
+ .season-stage:before{inset:0 0 auto;height:clamp(204px,60vw,305px);background:linear-gradient(180deg,transparent 58%,#10293b40 71%,#10293b 99%)}
+ .hero-copy{max-width:none;padding-top:clamp(164px,49vw,249px);margin:0}
+ .hero-copy .eyebrow{font-size:10px;letter-spacing:.075em;color:#ffca91;display:block;text-shadow:0 1px 5px #0e2136}
+ .hero-copy h1{font-size:clamp(27px,7.36vw,37px);line-height:1.09;max-width:17ch;margin:5px 0 9px}
+ .hero-copy p{font-size:14px;line-height:1.4;max-width:40ch}
+ #season-link{min-height:47px;font-size:15px;justify-content:center;gap:13px;width:100%;margin-top:14px;padding-inline:8px}
+ .slide-nav{padding:5px 0 3px}.slide-tabs{justify-content:space-between;width:100%;gap:0}.slide-tabs button{font-size:clamp(10px,2.95vw,13px)}
+ .slide-controls{position:absolute;inset:clamp(67px,19.5vw,99px) 7px auto;justify-content:space-between;pointer-events:none}
+ .slide-controls span{display:none}.slide-controls button{width:36px;height:36px;pointer-events:auto;background:#0a1f3480;border-color:#fffd}
+ .slide-controls svg{width:19px}
+ .tent-categories{padding:8px;gap:6px}.tent-categories a{flex-direction:column;justify-content:center;gap:2px;min-height:78px;text-align:center;padding:5px 3px;line-height:1.19;font-size:clamp(11px,3vw,13px)}
+ .tent-categories span{display:flex;align-items:center;min-height:2.4em}.tent-categories a>svg:last-child{display:none}.tent-mark{width:37px}
+ .side>div{padding:14px 12px}.side h2{font-size:clamp(18px,4.82vw,25px)}.go{font-size:clamp(11px,3vw,14px);gap:5px;margin-top:4px;line-height:1.15}.go svg{width:15px}
+ .side>img{object-position:center 43%}.side.hide>img{object-position:49% 45%}
+ .accessories,.heater{padding:14px 11px}.accessories h2,.heater h2{font-size:clamp(15px,4.1vw,22px);max-width:99%;line-height:1.16}
+ .category-tags{bottom:11px;left:8px;right:8px;gap:3px;justify-content:center;max-width:none;flex-wrap:wrap}
+ .category-tags span{font-size:clamp(9px,2.35vw,11px);padding:4px 5px}
+ .accessories>img,.heater>img{width:88%;height:50%;right:5%;bottom:21%;object-position:center}
+ .advantages{gap:9px}.advantages>div{align-items:center;flex-direction:row;gap:14px;padding:14px 16px}.advantages h3{font-size:15px;line-height:1.34}
+ .season-offers{grid-template-columns:1fr;gap:12px;margin-bottom:20px}
+.season-offers article{padding:21px}
+.season-offers h3{font-size:25px}
+.season-offers p{font-size:13px}
+.floor-right>img{display:none}
+}
+@media(max-width:380px){
+ .production-label{padding:0 10px;font-size:10px}.production-label span{font-size:9px}
+ .season-stage{padding-inline:13px}.hero-copy .eyebrow{font-size:9px}.hero-copy p{font-size:13px}
+ .category-tags{bottom:8px;left:5px;right:5px}.category-tags span{padding:4px 3px}.side>div{padding:12px 9px}
+ .advantages h3{font-size:14px}.accessories,.heater{padding:13px 8px}
+ .tent-categories a{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.slide-tabs button:after,.go svg,#season-link svg,.informer button,.tent-categories a>svg:last-child{transition:none}}
+
+.tent-mark{height:auto;aspect-ratio:1/1}
+.season-stage{touch-action:pan-y pinch-zoom}
+.side.sauna>img{top:-21%;height:106%;object-position:center bottom}
+.side.sauna:after{background:linear-gradient(0deg,#081b28 0%,#0c2231 15%,#0c2231aa 31%,#0c223100 56%)}
+@media(min-width:601px){
+ .seasonal[data-active-slide="0"] .season-stage:before{background:linear-gradient(90deg,#102939 27.1%,#102939d9 35%,#10293985 49%,#10293910 63%,transparent 71%),linear-gradient(0deg,#0b2232fa,#10293900 32%)}
+ .hero-copy p{letter-spacing:0;font-weight:580}
+ .seasonal[data-active-slide="2"] .hero-photo{object-position:center 39%}
+ .seasonal[data-active-slide="3"] .hero-photo{object-position:center 60%}
+}
+@media(max-width:600px){
+ .side.sauna>img{top:-25%;height:110%}
+ .hero-copy p{letter-spacing:0}
+ .tent-mark{width:34px}
+}
+
+.advantages h3{letter-spacing:0;word-spacing:.04em}
+.hero-copy p,.season-offers p{word-spacing:.02em}
+#utility-page p{overflow-wrap:anywhere}
+.product-gallery[hidden]{display:none}
+@media(min-width:601px){
+ .hero-copy p{max-width:min(36ch,94%)}
+ .hero-copy p,.hero-copy h1{text-shadow:0 1px 5px #0e223748}
+}
+@media(max-width:600px){
+ .advantages h3{font-weight:680;word-spacing:.055em}
+ .category-tags{flex-wrap:wrap;row-gap:4px}
+ .heater>img,.accessories>img{bottom:25%;height:46%}
+}
+@media(max-width:360px){.hero-copy p{max-width:30ch}}
